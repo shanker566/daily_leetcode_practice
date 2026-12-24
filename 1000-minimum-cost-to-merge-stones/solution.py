@@ -25,4 +25,4 @@ class Solution:
                     best += prefix[j + 1] - prefix[i]
                 dp[i][j] = best
 
-        return dp[0][n - 1]
+        return dp[0][n - 1]   #test
